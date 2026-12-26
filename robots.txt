@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://incellderm-thailand-buying-guide.vercel.app/sitemap.xml
